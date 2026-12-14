@@ -1,0 +1,29 @@
+{
+  "name": "pe-browser",
+  "version": "0.1.0",
+  "description": "PE Browser - navegador baseado em Electron/Chromium, otimizado para reproducao estavel de video (YouTube) em computadores com GPU AMD Radeon integrada e monitor conectado via adaptador USB 3.0 para HDMI.",
+  "main": "main.js",
+  "private": true,
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.pebrowser.app",
+    "productName": "PE Browser",
+    "win": {
+      "target": ["nsis"]
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*"
+    ]
+  }
+}
